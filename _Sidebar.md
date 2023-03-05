@@ -1,4 +1,4 @@
-Wiki overview pages:
+Wiki Main Pages:
 - [Wiki Start Page](https://github.com/Duugu/Sku/wiki/Home)
 - [First Steps](https://github.com/Duugu/Sku/wiki/First-Steps-Category)
 - [Guides](https://github.com/Duugu/Sku/wiki/Guides-Category)
