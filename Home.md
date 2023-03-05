@@ -1,6 +1,6 @@
 Welcome to the Sku wiki!
 
-There are some overview sub pages with lists of articles. They are also available via the Wiki Overview Pages side menu.
+There are some overview sub pages with lists of articles. Those overview pages are always accessible from any page via the Wiki Overview Pages side menu.
 - [First Steps](https://github.com/Duugu/Sku/wiki/First-Steps)
 - [How To](https://github.com/Duugu/Sku/wiki/How-To)
 - [FAQ](https://github.com/Duugu/Sku/wiki/FAQ)
