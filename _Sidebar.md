@@ -1,5 +1,5 @@
 Wiki overview pages:
-- [Start page](https://github.com/Duugu/Sku/wiki/Home)
+- [Wiki Start Page](https://github.com/Duugu/Sku/wiki/Home)
 - [First Steps](https://github.com/Duugu/Sku/wiki/First-Steps)
 - [How To](https://github.com/Duugu/Sku/wiki/How-To)
 - [FAQ](https://github.com/Duugu/Sku/wiki/FAQ)
