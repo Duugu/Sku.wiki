@@ -1,1 +1,1 @@
-No content on this page yet
+There are no guides yet.
