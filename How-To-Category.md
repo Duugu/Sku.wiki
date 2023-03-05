@@ -1,4 +1,4 @@
-# Table of Content
+# Table of Contents
 - [Gameplay](https://github.com/Duugu/Sku/wiki/How-To#Gameplay)
 	- [How / where do I repair my equipment?](https://github.com/Duugu/Sku/wiki/How-To#how--where-do-i-repair-my-equipment)
 	- [How do I find available quests?](https://github.com/Duugu/Sku/wiki/How-To#how-do-i-find-available-quests)
