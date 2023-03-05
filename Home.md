@@ -1,6 +1,6 @@
 Welcome to the Sku wiki!
 
-There are some main pages. Those pages are always available from any page via the Wiki Overview Pages side menu.
+There are some main pages. Those pages are always available from any page via the Wiki Main Pages side menu.
 - [Wiki Start Page](https://github.com/Duugu/Sku/wiki/Home) (this page)
 - [First Steps](https://github.com/Duugu/Sku/wiki/First-Steps-Category)
 - [Guides](https://github.com/Duugu/Sku/wiki/Guides-Category)
