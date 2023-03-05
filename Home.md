@@ -6,3 +6,4 @@ There are some overview sub pages with lists of articles. Those overview pages a
 - [FAQ](https://github.com/Duugu/Sku/wiki/FAQ)
 - [Tipps and Tricks](https://github.com/Duugu/Sku/wiki/Tipps-and-Tricks)
 - [Guides](https://github.com/Duugu/Sku/wiki/Guides)
+- [Important Links](https://github.com/Duugu/Sku/wiki/Important-Links)
