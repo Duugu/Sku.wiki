@@ -1,6 +1,6 @@
 # Making gold
 In WoW everyone always struggles with money problems at the beginning. That's why it's important to find a way to make more money.
-## General tipps
+## General tipps on making gold
 Inventory: In the beginning you start off with only one bag with 16 or 20 slots, where all your loot goes to. Of course you can find new bags or earn them and thus increase your inventory with up to 4 additional bags. Additionally you have slots for bags in the bank, which can be found in every capital city. You can also buy larger bags from a fellow player, whose profession is Tailor. Or learn tailoring yourself.
 
 Some important notes about inventory: Whenever you are in any city/settlement/outpost, find a nearby merchant to sell the scrap in your bag or bags. This way you can free up some room. There's nothing more frustrating than finally managing to loot a quest item, only to find you don't have enough room in your inventory to pick it up.
