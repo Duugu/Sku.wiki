@@ -2,9 +2,9 @@
 - [Making gold](https://github.com/Duugu/Sku/wiki/How-To#Gameplay)
 	- [General tipps on making gold(https://github.com/Duugu/Sku/wiki/Tipps-and-Tricks-Category#general-tipps-on-making-gold)
 - [How to actually make gold(https://github.com/Duugu/Sku/wiki/Tipps-and-Tricks-Category#general-tipps-on-making-gold)
-	- [Method 1: Farming and selling stuff to a NPC merchant]()
-	- [Method 2: Farming and selling at the auction house]()
-	- [Method 3: Farming, disenchant part of the items and sent mats from disenchanting to a banking character]()
+	- [Method 1: Farming and selling stuff to a NPC merchant](https://github.com/Duugu/Sku/wiki/Tipps-and-Tricks-Category#method-1-farming-and-selling-stuff-to-a-npc-merchant)
+	- [Method 2: Farming and selling at the auction house](https://github.com/Duugu/Sku/wiki/Tipps-and-Tricks-Category#method-2-farming-and-selling-at-the-auction-house)
+	- [Method 3: Farming, disenchant part of the items and sent mats from disenchanting to a banking character](https://github.com/Duugu/Sku/wiki/Tipps-and-Tricks-Category#method-3-farming-disenchant-part-of-the-items-and-sent-mats-from-disenchanting-to-a-banking-character)
 
 # Making gold
 In WoW everyone always struggles with money problems at the beginning. That's why it's important to find a way to make more money.
