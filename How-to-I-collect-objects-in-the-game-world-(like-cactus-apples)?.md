@@ -1,44 +1,24 @@
 First, use a waypoint to that object (there are waypoints to all objects in the game) to navigate to its position.
-
 Then you are using scan and interact with mouseover for interacting with objects in the game world, fishing, finding corpses and more.
-
 Scanning is automatically turning your camera around you (and thus the mouse pointer) very fast.
-
 While doing that it is constantly checking if the mouse pointer is getting over an object.
-
 If that is the case it instantly stops turning, and thus your mouse pointer will be on the object.
-
 With the mouse pointing on the object you then can press the new shortcut Shift + G (interact with mouse over) to right click on that object.
-
 Shift + G is working like the shortcut G (interact with target), except it is interacting with the object under your mouse, instead of your current target.
-
 Your character will either directly use the object (if you are in use range), or move to the object and use it then.
-
 The scan stops on the first found object (see below for what objects the different scans are looking for).
-
 You then can either press SHIFT + G to interact with that object, or using SHIFT + L to continue the scan to find another object of that type.
-
 A running scan will be instantly stopped if you do start moving.
-
 The different scans:
-
 There are 8 different scans available. They have different ranges and accuracies and they are scanning for different objects. You will find details on them below this list.
-
-Scan 1: SHIFT + U, 360 10 fast, herbs, mining nodes
-
-Scan 2: SHIFT + I, 100 Front, fishing bobber
-
-Scan 3: SHIFT + O, 360 10 fast, usable objects
-
-Scan 4: SHIFT + P, 360 10 fast, lootable corpse, skinnable corpse
-
-Scan 5: CONTROL + SHIFT + U, 360 30 fast, herb, mining nodes
-
-Scan 6: CONTROL + SHIFT + O, 360 30 fast, usable objects
-
-Scan 7: CONTROL + SHIFT + P, 360 30 fast, lootable corpse, skinnable corpse
-
-Scan 8: CONTROL + SHIFT + I, 360 30 accurate, any
+* Scan 1: SHIFT + U, 360 10 fast, herbs, mining nodes
+* Scan 2: SHIFT + I, 100 Front, fishing bobber
+* Scan 3: SHIFT + O, 360 10 fast, usable objects
+* Scan 4: SHIFT + P, 360 10 fast, lootable corpse, skinnable corpse
+* Scan 5: CONTROL + SHIFT + U, 360 30 fast, herb, mining nodes
+* Scan 6: CONTROL + SHIFT + O, 360 30 fast, usable objects
+* Scan 7: CONTROL + SHIFT + P, 360 30 fast, lootable corpse, skinnable corpse
+* Scan 8: CONTROL + SHIFT + I, 360 30 accurate, any
 
 Details on the scans:
 
