@@ -1,4 +1,4 @@
-# Table of Content
+# Table of Contents
 - [Making gold](https://github.com/Duugu/Sku/wiki/How-To#Gameplay)
 	- [General tipps on making gold](https://github.com/Duugu/Sku/wiki/Tipps-and-Tricks-Category#general-tipps-on-making-gold)
 - [How to actually make gold](https://github.com/Duugu/Sku/wiki/Tipps-and-Tricks-Category#how-to-actually-make-gold)
