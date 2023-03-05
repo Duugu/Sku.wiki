@@ -1,3 +1,3 @@
-# Tips and Tricks articles
+This is a list of tipps and tricks pages.
 
 - [Making gold](https://github.com/Duugu/Sku/wiki/Making-Gold)
