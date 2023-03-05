@@ -1,13 +1,13 @@
 # FAQ categories
-- [Known issues/bugs](https://github.com/Duugu/Sku/wiki/FAQ/_edit#known-issuesbugs)
-- [Installation, setup, server selection, character creation](https://github.com/Duugu/Sku/wiki/FAQ/_edit#installation-setup-server-selection-character-creation)
+- [Known issues/bugs](https://github.com/Duugu/Sku/wiki/FAQ#known-issuesbugs)
+- [Installation, setup, server selection, character creation](https://github.com/Duugu/Sku/wiki/FAQ#installation-setup-server-selection-character-creation)
 
 ## Known issues/bugs
-## Why did the addon suddenly stop reading the chat?
+### Why did the addon suddenly stop reading the chat?
 There is a bug within the Blizzard TTS implementation (that one is used to read the chat). It should be solved by just leaving the WoW client window and get back to it again. You don't need to close the client. Just change the focus to something else (desktop, application, whatever) and back to wow.
 
 ## Installation, setup, server selection, character creation
-## What game version we're playing?
+### What game version we're playing?
 We're playing WoW The Burning Crusade Classic. NOT Warcraft Classic or Retail (that is named just World of Warcraft). The addon is only for WoW The Burning Crusade Classic. You can't use it with any other game version.
 
 ### Can I use a starter account to test the game for free?
