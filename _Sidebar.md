@@ -1,4 +1,4 @@
-- Test link
+- [Test category](Test category)
 - Zones
 - Features
 - FAQ
