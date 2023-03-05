@@ -1,4 +1,4 @@
-# Topics
+# Table of Contents
 - [Known issues/bugs](https://github.com/Duugu/Sku/wiki/FAQ#known-issuesbugs)
 - [Installation, setup, server selection, character creation](https://github.com/Duugu/Sku/wiki/FAQ#installation-setup-server-selection-character-creation)
 
