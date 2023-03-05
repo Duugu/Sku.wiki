@@ -1,4 +1,4 @@
-- [Test category](Test category)
+- [Test category](https://github.com/Duugu/Sku/wiki/Test-category)
 - Zones
 - Features
 - FAQ
