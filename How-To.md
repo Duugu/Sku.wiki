@@ -1,8 +1,9 @@
 # How To Categories
 - [Gameplay](https://github.com/Duugu/Sku/wiki/How-To#Gameplay)
-	- [How do I find available quests?](https://github.com/Duugu/Sku/wiki/How-To#Gameplay)
-	- [How to I get my current distance to an NPC / creature?](https://github.com/Duugu/Sku/wiki/How-To#Gameplay)
-	- [Where do I get details on what abilities are on my action bars and how to I customise that?](https://github.com/Duugu/Sku/wiki/How-To#Gameplay)
+	- [How / where do I repair my equipment?](https://github.com/Duugu/Sku/wiki/How-To#how--where-do-i-repair-my-equipment)
+	- [How do I find available quests?](https://github.com/Duugu/Sku/wiki/How-To#how-do-i-find-available-quests)
+	- [How to I get my current distance to an NPC / creature?](https://github.com/Duugu/Sku/wiki/How-To#how-to-i-get-my-current-distance-to-an-npc--creature)
+	- [Where do I get details on what abilities are on my action bars and how to I customise that?](https://github.com/Duugu/Sku/wiki/How-To#where-do-i-get-details-on-what-abilities-are-on-my-action-bars-and-how-to-i-customise-that)
 
 ## Gameplay
 ### How / where do I repair my equipment?
