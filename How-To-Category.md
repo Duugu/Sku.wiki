@@ -1,4 +1,3 @@
-This is a list of short how to articles.
+This is a list of short how to wiki pages.
 
-# How To Article pages
 - [Gameplay](https://github.com/Duugu/Sku/wiki/How-To:-Gameplay)
