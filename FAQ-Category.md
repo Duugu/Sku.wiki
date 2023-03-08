@@ -13,6 +13,8 @@
    - [How do I end the login / gaming script?](https://github.com/Duugu/Sku/wiki/FAQ-Category#where-can-i-update-the-addons)
    - [Do I need a numpad to use the addon / play the game?](https://github.com/Duugu/Sku/wiki/FAQ-Category#do-i-need-a-numpad-to-use-the-addon--play-the-game)
    - [Can I change the key bindings from NUMPAD 7-9 to something else?](https://github.com/Duugu/Sku/wiki/FAQ-Category#can-i-change-the-key-bindings-from-numpad-7-9-to-something-else)
+- [General Gameplay](https://github.com/Duugu/Sku/wiki/FAQ-Category#general-hameplay)
+   - [What slash commands are available in the game??](https://github.com/Duugu/Sku/wiki/FAQ-Category#What-slash-commands-are-available-in-the-game)
 
 # Known issues/bugs
 ## Why did the addon suddenly stop reading the chat?
@@ -61,3 +63,7 @@ It would be very, very helpful, but it isn't 100% required.
 
 ## Can I change the key bindings from NUMPAD 7-9 to something else?
 You can't, sorry.
+
+# General Gameplay
+## What slash commands are available in the game?
+Here is a list: https://wowpedia.fandom.com/wiki/Macro_commands
