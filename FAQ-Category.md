@@ -1,7 +1,7 @@
 # Table of Contents
-- [Known issues/bugs](https://github.com/Duugu/Sku/wiki/FAQ#known-issuesbugs)
+- [Known issues/bugs](https://github.com/Duugu/Sku/wiki/FAQ-Category#known-issuesbugs)
    - [Why did the addon suddenly stop reading the chat?](https://github.com/Duugu/Sku/wiki/FAQ-Category#why-did-the-addon-suddenly-stop-reading-the-chat)
-- [Installation, setup, server selection, character creation](https://github.com/Duugu/Sku/wiki/FAQ#installation-setup-server-selection-character-creation)
+- [Installation, setup, server selection, character creation](https://github.com/Duugu/Sku/wiki/FAQ-Category#installation-setup-server-selection-character-creation)
    - [What game version we're playing?](https://github.com/Duugu/Sku/wiki/FAQ-Category#what-game-version-were-playing)
    - [Can I use a starter account to test the game for free?](https://github.com/Duugu/Sku/wiki/FAQ-Category#can-i-use-a-starter-account-to-test-the-game-for-free)
    - [What server / realm should I choose to play on?](https://github.com/Duugu/Sku/wiki/FAQ-Category#what-server--realm-should-i-choose-to-play-on)
