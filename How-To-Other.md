@@ -3,7 +3,7 @@
 - [Installing NVDA Sapi?](https://github.com/Duugu/Sku/wiki/How-To-Other#installing-nvda-sapi)
 - [How to create an aura](https://github.com/Duugu/Sku/wiki/How-To-Other#how-to-create-an-aura)
 - [How to ride the elevator in Thunder Bluff](https://github.com/Duugu/Sku/wiki/How-To-Other#How-to-ride-the-elevator-in-Thunder-Bluff)
-- [How to set auto casting for pet spells to on/off](https://github.com/Duugu/Sku/wiki/How-To-Other#)
+- [How to set auto casting for pet spells to on/off](https://github.com/Duugu/Sku/wiki/How-To-Other#how-to-set-auto-casting-for-pet-spells-to-onoff)
 
 
 # Installing NVDA Sapi
@@ -40,6 +40,6 @@ If you have selected at least one condition (attribute, operator, value) and one
 Video tutorial: https://youtu.be/UEkgrypKvR4
 
 # How to set auto casting for pet spells to on/off
-/petautocastoff spellname
-/petautocaston spellname
-/petautocasttoggle spellname
+/petautocastoff spellname<br>
+/petautocaston spellname<br>
+/petautocasttoggle spellname<br>

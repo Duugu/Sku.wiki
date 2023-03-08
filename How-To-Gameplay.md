@@ -7,7 +7,7 @@
 - [How do I find a merchant to sell or buy stuff?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#how-do-i-find-a-merchant-to-sell-or-buy-stuff)
 - [I've accidentally closed the Resurrect popup at my corpse. What now?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#ive-accidentally-closed-the-resurrect-popup-at-my-corpse-what-now)
 - [I've accidentally closed the release spirit popup after dying. What now?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#ive-accidentally-closed-the-release-spirit-popup-after-dying-what-now)
-
+- [How to do mining and herbalism?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#How-to-do-mining-and-herbalism)
 
 # How / where do I repair my equipment?
 Most weapon/armor vendors do repair. Usually you don't need to do that manually. It's enough to get to such a merchant and interact with it. The addon automatically repairs your stuff if you're interacting with a merchant who provides the option to repair. If you have enough money.
@@ -39,3 +39,14 @@ Move more than 35 meters away from your corpse (press CTRL + ALT to get the dist
 
 # I've accidentally closed the release spirit popup after dying. What now?
 Open the chat, enter /script RepopMe() and press ENTER to automatically release your spirit. Alternatively use /reload.
+
+# How to do mining and herbalism?
+Buy a pick from the mining supplies vendor. (Only for mining, nothing required for herbalism.)
+Add the "Find minerals" or "Find herbs" skill to some action button (it is under General, as all other profession skills) and use it once after login to enable it.
+Then get to some vein/herb spawn point (copper, if you just learned mining, peacebloom with herbalism). Either by just walking around in low level areas, or by setting Navigation > Options > Show herbs and mining node waypoints to on and find some copper vein/peacebloom waypoint and taking a close route to that.
+At the spawn point enable Interact Soft Targeting (if that isn't enabled). Turn around until the resource is detected by soft targeting.
+Then either manually move to that vein/herb (based on the direction and distance, doing more scans in between, to see if you are getting close), or use the quick waypoints. The scan sets quick waypoints 1-4 to the found resources. First found resource is quick waypoint 1, second is 2, and so on. Use shift f5-f8 to start a navigation to the quick waypoint (shift + f5 is quick waypoint 1, shift + f8 is 4).
+There is an option to constantly scan for mining nodes/herbs while you are moving: notify on resources (mining nodes, herbs). If you are moving the feature is permanently scanning for resource that are popping up on the minimap. You are notified If there are new resources, and can then do the usual resource scan to get it.
+The default setting is Off. Enable it under core > options > resource scanning > notify on resources.
+There is a key bind for this feature: core > sku key binds > bind key > toggle notify on resources
+It is scanning for the same resources that are enabled for the usual scans (core > options > resource scanning > mining/herbs). 
