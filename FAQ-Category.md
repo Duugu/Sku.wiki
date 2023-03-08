@@ -1,17 +1,18 @@
 # Table of Contents
 - [Known issues/bugs](https://github.com/Duugu/Sku/wiki/FAQ#known-issuesbugs)
-   - [Why did the addon suddenly stop reading the chat?]()
+   - [Why did the addon suddenly stop reading the chat?](https://github.com/Duugu/Sku/wiki/FAQ-Category#why-did-the-addon-suddenly-stop-reading-the-chat)
 - [Installation, setup, server selection, character creation](https://github.com/Duugu/Sku/wiki/FAQ#installation-setup-server-selection-character-creation)
-   - [What game version we're playing?]()
-   - [Can I use a starter account to test the game for free?]()
-   - [What server / realm should I choose to play on?]()
-   - [Is there a setup guide for Mac users?]()
-   - [Can I play on all servers / realms? Even spanish or brazil?]()
-   - [Is the TTS speed adjustable?]()
-   - [What is the Skufluegel addon?]()
-   - [How do I end the login / gaming script?]()
-   - [Do I need a numpad to use the addon / play the game?]()
-   - [Can I change the key bindings from NUMPAD 7-9 to something else?]()
+   - [What game version we're playing?](https://github.com/Duugu/Sku/wiki/FAQ-Category#what-game-version-were-playing)
+   - [Can I use a starter account to test the game for free?](https://github.com/Duugu/Sku/wiki/FAQ-Category#can-i-use-a-starter-account-to-test-the-game-for-free)
+   - [What server / realm should I choose to play on?](https://github.com/Duugu/Sku/wiki/FAQ-Category#what-server--realm-should-i-choose-to-play-on)
+   - [Is there a setup guide for Mac users?](https://github.com/Duugu/Sku/wiki/FAQ-Category#is-there-a-setup-guide-for-mac-users)
+   - [Can I play on all servers / realms? Even spanish or brazil?](https://github.com/Duugu/Sku/wiki/FAQ-Category#can-i-play-on-all-servers--realms-even-spanish-or-brazil)
+   - [Is the TTS speed adjustable?](https://github.com/Duugu/Sku/wiki/FAQ-Category#is-the-tts-speed-adjustable)
+   - [What is the Skufluegel addon?](https://github.com/Duugu/Sku/wiki/FAQ-Category#what-is-the-skufluegel-addon)
+   - [How do I end the login / gaming script?](https://github.com/Duugu/Sku/wiki/FAQ-Category#how-do-i-end-the-login--gaming-script)
+   - [How do I end the login / gaming script?](https://github.com/Duugu/Sku/wiki/FAQ-Category#where-can-i-update-the-addons)
+   - [Do I need a numpad to use the addon / play the game?](https://github.com/Duugu/Sku/wiki/FAQ-Category#do-i-need-a-numpad-to-use-the-addon--play-the-game)
+   - [Can I change the key bindings from NUMPAD 7-9 to something else?](https://github.com/Duugu/Sku/wiki/FAQ-Category#can-i-change-the-key-bindings-from-numpad-7-9-to-something-else)
 
 # Known issues/bugs
 ## Why did the addon suddenly stop reading the chat?
@@ -24,7 +25,7 @@ We're playing WoW The Burning Crusade Classic. NOT Warcraft Classic or Retail (t
 ## Can I use a starter account to test the game for free?
 No, you can't. With the free starter account you can play/test the Retail game version only. You can't have access to what we're playing (WoW The Burning Crusade Classic). You need a payed subscription for that.
 
-## Which server / realm should I choose to play on?
+## What server / realm should I choose to play on?
 Servers/realms and guilds (if there are any suggested guilds for a server):
 ### U.S. region:
 - Alliance: Pagle (US East); suggested guild: "empathy" or "void zone commune"

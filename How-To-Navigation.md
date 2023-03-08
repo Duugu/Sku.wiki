@@ -1,6 +1,6 @@
 # Table of Contents
-- [How do I navigate using waypoints, routes and close routes?]()
-- [How do I navigate to my corpse on death?]()
+- [How do I navigate using waypoints, routes and close routes?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#how-do-i-navigate-using-waypoints-routes-and-close-routes)
+- [How do I navigate to my corpse on death?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#how-do-i-navigate-to-my-corpse-on-death)
 
 # How do I navigate using waypoints, routes and close routes?
 There are basically three options to navigate to destinations: routes, close routes, and waypoints.
