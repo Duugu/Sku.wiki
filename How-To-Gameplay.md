@@ -11,27 +11,35 @@
 
 # How / where do I repair my equipment?
 Most weapon/armor vendors do repair. Usually you don't need to do that manually. It's enough to get to such a merchant and interact with it. The addon automatically repairs your stuff if you're interacting with a merchant who provides the option to repair. If you have enough money.
+
 To find such a merchant look for waypoints with armor, weapon, smith, etc. added to the vendors name. Then follow the route to that merchant.
 If you would like to manually repair, interact with such a merchant, and find the Repair option in the audio menu.
+
 Important: There are some fake waypoints for merchants and trainers in the lists (long story, Blizzards fault in short 😊). Those waypoints are not real NPCs. However, they are easy to recognize. ALL real NPCs do have names. A first name and a last name, or just a first name. But there always is a name. Like Cairne Bloodhoof, Weapon merchant. If you get a waypoint without a name in it (like just Weapon merchant), then that is a fake waypoint. Don't use it.
 
 # How do I find available quests?
 Open your questbook with L. The audio menu opens with your questlog selected. If you don't have any quests yet, go down to Quest database, right to Starts in zone, right again to by distance and right again. There you will find a comprehensive list of all quests you could accept on your current level, sorted by the distance to the quest giver.
+
 Select a quest, go right and choose Quest start to see the name of the quest giver. Go right again, and you will be able to start a route, close route or waypoint navigation to that questgiver. If you have no idea what a route is, read How do I navigate using waypoints, routes and close routes? first!
 
 # Where do I get details on what abilities are on my action bars and how to I customise that?
 Go to Core > Action bars > Main action bar. That's your first action bar (there are 6 of them). Go right to see the 12 slots of that bar and what's currently assigned to each slot.
+
 If you just started the game, there's the attack ability assigned to button 1. And that button 1 is bound to the keyboard key 1. What is on button 2-5 depends on your class. Just go down to see all buttons and their assignments. If you would like to know what that action is, just read the tooltip for that button (press shift + down arrow on that menu entry, hold SHIFT and repleatly press DOWN to read the text).
+
 If you would like to assign abilities to action bar slots, select the slot, and go right. Go down and you will find submenus with different categories for abilities. Choose an ability from one of the submenus, and press enter to assign that ability to the specific action bar slot.
 
 # What is that attack ability on my action bar and how is it working?
 The attack ability (default action button 1, which is bound to the key 1), also named auto attack, is a toggle ability for melee combat.
 All other abilities are single use. Press an action button with a spell, and you will cast one spell. Press an action button with food, an you will eat exactly one food.
+
 Attack is the only ability that will be toggled instead. Press the attack action button once to toggle melee combat on. Your character will start attacking your target (if you are in melee range) and constantly keep attacking. Press the button again, to toggle attack to off, and your character will stop attacking.
+
 Due to that it makes no sense to spam that attack button. You just would constantly toggle the attack on and off, leading to no attacks at all. Instead, press it just once at the start of combat, to enable auto attack, and just let your character do the rest.
 
 # How do I find a merchant to sell or buy stuff?
 Use waypoints or routes to waypoints with merchants (if you have no idea what that means, read "How to navigate using waypoints, routes and close routes" first). In waypoint lists filter for terms like goods, weapons, armor, merchant to find merchants.
+
 Important: There are some fake waypoints for merchants and trainers in the lists (long story, Blizzards fault :)). Those waypoints are not real NPCs. However, they are easy to recognize. ALL real NPCs do have names. A first name and a last name, or just a first name. But there always is a name. Like Cairne Bloodhoof, Weapon merchant. If you get a waypoint without a name in it (like just Weapon merchant), then that is a fake waypoint. Don't use that.
 
 # I've accidentally closed the Resurrect popup at my corpse. What now?
@@ -43,10 +51,12 @@ Open the chat, enter /script RepopMe() and press ENTER to automatically release 
 # How to do mining and herbalism?
 Buy a pick from the mining supplies vendor. (Only for mining, nothing required for herbalism.)
 Add the "Find minerals" or "Find herbs" skill to some action button (it is under General, as all other profession skills) and use it once after login to enable it.
+
 Then get to some vein/herb spawn point (copper, if you just learned mining, peacebloom with herbalism). Either by just walking around in low level areas, or by setting Navigation > Options > Show herbs and mining node waypoints to on and find some copper vein/peacebloom waypoint and taking a close route to that.
+
 At the spawn point enable Interact Soft Targeting (if that isn't enabled). Turn around until the resource is detected by soft targeting.
 Then either manually move to that vein/herb (based on the direction and distance, doing more scans in between, to see if you are getting close), or use the quick waypoints. The scan sets quick waypoints 1-4 to the found resources. First found resource is quick waypoint 1, second is 2, and so on. Use shift f5-f8 to start a navigation to the quick waypoint (shift + f5 is quick waypoint 1, shift + f8 is 4).
+
 There is an option to constantly scan for mining nodes/herbs while you are moving: notify on resources (mining nodes, herbs). If you are moving the feature is permanently scanning for resource that are popping up on the minimap. You are notified If there are new resources, and can then do the usual resource scan to get it.
-The default setting is Off. Enable it under core > options > resource scanning > notify on resources.
-There is a key bind for this feature: core > sku key binds > bind key > toggle notify on resources
-It is scanning for the same resources that are enabled for the usual scans (core > options > resource scanning > mining/herbs). 
+
+The default setting is Off. Enable it under core > options > resource scanning > notify on resources. There is a key bind for this feature: core > sku key binds > bind key > toggle notify on resources. It is scanning for the same resources that are enabled for the usual scans (core > options > resource scanning > mining/herbs). 
