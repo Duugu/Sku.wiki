@@ -3,6 +3,11 @@
 - [How do I find available quests?](https://github.com/Duugu/Sku/wiki/How-To#how-do-i-find-available-quests)
 - [How to I get my current distance to an NPC / creature?](https://github.com/Duugu/Sku/wiki/How-To#how-to-i-get-my-current-distance-to-an-npc--creature)
 - [Where do I get details on what abilities are on my action bars and how to I customise that?](https://github.com/Duugu/Sku/wiki/How-To#where-do-i-get-details-on-what-abilities-are-on-my-action-bars-and-how-to-i-customise-that)
+- [What is that attack ability on my action bar and how is it working?]()
+- [How do I find a merchant to sell or buy stuff?]()
+- [I've accidentally closed the Resurrect popup at my corpse. What now?]()
+- [I've accidentally closed the release spirit popup after dying. What now?]()
+
 
 # How / where do I repair my equipment?
 Most weapon/armor vendors do repair. Usually you don't need to do that manually. It's enough to get to such a merchant and interact with it. The addon automatically repairs your stuff if you're interacting with a merchant who provides the option to repair. If you have enough money.
@@ -14,11 +19,23 @@ Important: There are some fake waypoints for merchants and trainers in the lists
 Open your questbook with L. The audio menu opens with your questlog selected. If you don't have any quests yet, go down to Quest database, right to Starts in zone, right again to by distance and right again. There you will find a comprehensive list of all quests you could accept on your current level, sorted by the distance to the quest giver.
 Select a quest, go right and choose Quest start to see the name of the quest giver. Go right again, and you will be able to start a route, close route or waypoint navigation to that questgiver. If you have no idea what a route is, read How do I navigate using waypoints, routes and close routes? first!
 
-# How to I get my current distance to an NPC / creature?
-There is a feature to have the distance to NPCs and creatures announced. But you do need to enable that. It's SkuCore > Range. There are different settings for friendly, hostile and unknown targets. (Unknown are things like the corpse of a dead creature.)
-You can set up a lot of different alerts for different distances. Spoken, or just a sound. Go through those options, set sounds for the target types, and test it.
-
 # Where do I get details on what abilities are on my action bars and how to I customise that?
-Go to SkuCore > Action bars > Main action bar. That's your first action bar (there are 6 of them). Go right to see the 12 slots of that bar and what's currently assigned to each slot.
+Go to Core > Action bars > Main action bar. That's your first action bar (there are 6 of them). Go right to see the 12 slots of that bar and what's currently assigned to each slot.
 If you just started the game, there's the attack ability assigned to button 1. And that button 1 is bound to the keyboard key 1. What is on button 2-5 depends on your class. Just go down to see all buttons and their assignments. If you would like to know what that action is, just read the tooltip for that button (press shift + down arrow on that menu entry, hold SHIFT and repleatly press DOWN to read the text).
 If you would like to assign abilities to action bar slots, select the slot, and go right. Go down and you will find submenus with different categories for abilities. Choose an ability from one of the submenus, and press enter to assign that ability to the specific action bar slot.
+
+# What is that attack ability on my action bar and how is it working?
+The attack ability (default action button 1, which is bound to the key 1), also named auto attack, is a toggle ability for melee combat.
+All other abilities are single use. Press an action button with a spell, and you will cast one spell. Press an action button with food, an you will eat exactly one food.
+Attack is the only ability that will be toggled instead. Press the attack action button once to toggle melee combat on. Your character will start attacking your target (if you are in melee range) and constantly keep attacking. Press the button again, to toggle attack to off, and your character will stop attacking.
+Due to that it makes no sense to spam that attack button. You just would constantly toggle the attack on and off, leading to no attacks at all. Instead, press it just once at the start of combat, to enable auto attack, and just let your character do the rest.
+
+# How do I find a merchant to sell or buy stuff?
+Use waypoints or routes to waypoints with merchants (if you have no idea what that means, read "How to navigate using waypoints, routes and close routes" first). In waypoint lists filter for terms like goods, weapons, armor, merchant to find merchants.
+Important: There are some fake waypoints for merchants and trainers in the lists (long story, Blizzards fault :)). Those waypoints are not real NPCs. However, they are easy to recognize. ALL real NPCs do have names. A first name and a last name, or just a first name. But there always is a name. Like Cairne Bloodhoof, Weapon merchant. If you get a waypoint without a name in it (like just Weapon merchant), then that is a fake waypoint. Don't use that.
+
+# I've accidentally closed the Resurrect popup at my corpse. What now?
+Move more than 35 meters away from your corpse (press CTRL + ALT to get the distance to it), and then move back to the corpse. The resurrect popup should appear again. Or, just use /reload. The popup should be there after the reload.
+
+# I've accidentally closed the release spirit popup after dying. What now?
+Open the chat, enter /script RepopMe() and press ENTER to automatically release your spirit. Alternatively use /reload.
