@@ -3,14 +3,15 @@
 - [Installing NVDA Sapi?](https://github.com/Duugu/Sku/wiki/How-To-Other#installing-nvda-sapi)
 - [How to create an aura](https://github.com/Duugu/Sku/wiki/How-To-Other#how-to-create-an-aura)
 - [How to ride the elevator in Thunder Bluff](https://github.com/Duugu/Sku/wiki/How-To-Other#How-to-ride-the-elevator-in-Thunder-Bluff)
+- [How to set auto casting for pet spells to on/off](https://github.com/Duugu/Sku/wiki/How-To-Other#)
 
 
 # Installing NVDA Sapi
-- First, download the required file: https://tiflojuegos.com/download/get/1697/nvda-sapi
-- Extract NVDA sapi and make sure that the folder is called only NVDA sapi, then move it to your C: drive.
-- After moving the folder to your c drive, enter into the folder and open up both 32 and 64 bit reg files, press yes on both two files.
-- In the ingame Sku menu (Shift + f1) go to Chat > Options > TTS pause tags and set that to Off.
-- Then select NVDA sapi as your sapi voice (Chat > Options > TTS voice) and you are ready to go!
+First, download the required file: https://tiflojuegos.com/download/get/1697/nvda-sapi
+Extract NVDA sapi and make sure that the folder is called only NVDA sapi, then move it to your C: drive.
+After moving the folder to your c drive, enter into the folder and open up both 32 and 64 bit reg files, press yes on both two files.
+In the ingame Sku menu (Shift + f1) go to Chat > Options > TTS pause tags and set that to Off.
+Then select NVDA sapi as your sapi voice (Chat > Options > TTS voice) and you are ready to go!
 
 # How to create an aura
 Under "Auras > New" you can crate as many "Auras" as you like. 
@@ -37,3 +38,8 @@ If you have selected at least one condition (attribute, operator, value) and one
 
 # How to ride the elevator in Thunder Bluff
 Video tutorial: https://youtu.be/UEkgrypKvR4
+
+# How to set auto casting for pet spells to on/off
+/petautocastoff spellname
+/petautocaston spellname
+/petautocasttoggle spellname
