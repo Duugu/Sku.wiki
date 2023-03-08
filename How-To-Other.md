@@ -14,27 +14,22 @@ In the ingame Sku menu (Shift + f1) go to Chat > Options > TTS pause tags and se
 Then select NVDA sapi as your sapi voice (Chat > Options > TTS voice) and you are ready to go!
 
 # How to create an aura
-Under "Auras > New" you can crate as many "Auras" as you like. 
-Auras are unique monitoring units that are activated under specified conditions.
-Each aura has one or more conditions and actions.
-If all conditions of an aura are true, then the actions of the aura are performed.
-Conditions can be things like "spell name", "item name", "target", etc.
-Actions can either give output stuff in chat or audio.
+Under "Auras > New" you can crate as many "Auras" as you like. Auras are unique monitoring units that are activated under specified conditions.
+Each aura has one or more conditions and actions. If all conditions of an aura are true, then the actions of the aura are performed. Conditions can be things like "spell name", "item name", "target", etc. Actions can either give output stuff in chat or audio.
+
 Creating an aura:
 IMPORTANT: In this menu, the ENTER and RIGHT/LEFT ARROW keys have different meaning. Always move right using the right arrow, not enter. ENTER completes the creation.
-Go to Auras > New Aura and go right on If
-Set up at least on condition for the aura. Every condition always consists of three elements:
-Attribute: the property to which the condition refers. Examples: Spell name, aura type (buff or debuff), event type.
-Operator: The operator that is used to evaluate the actual attributes value with the value you defined. Examples "equal", "unequal", "greater than", "less than".
-Value: the value that is avaluated agains the current value of the attribute via the operator.
-Example: "Attribute" is "Spell Name", "Operator" is "Equal", and "Value" is "Arcane Intellect". The final condition would be "If spell name equals arcane intellect".
+
+- Go to Auras > New Aura and go right on If
+- Set up at least on condition for the aura. Every condition always consists of three elements:
+	- Attribute: the property to which the condition refers. Examples: Spell name, aura type (buff or debuff), event type.
+	- Operator: The operator that is used to evaluate the actual attributes value with the value you defined. Examples "equal", "unequal", "greater than", "less than".
+	- Value: the value that is avaluated agains the current value of the attribute via the operator.
+- Example: "Attribute" is "Spell Name", "Operator" is "Equal", and "Value" is "Arcane Intellect". The final condition would be "If spell name equals arcane intellect".
+
 So, if you go right from New Aura > If, then you are in the list of attributes and need to select an attribute for the first condition. Then you go to the right and select an operator. Then you go to the right and select a value. That specifies your first condition. Then, if you go right again, the attributes list comes again and you could set a second condition (with attribute, operator, and value) for the aura.
-If you don't want to set any addition conditions, you need to set the action that will be executed if all conditions are true.
-To do this, select the attribute "Action" in the attribute list and go to the right again.
-Then there's a list with all actions that are available (audio output, chat output, etc).
-Select an action from the list and go to the right again. You will find all values that you can add to the output. Examples: "Spell name", "Target", etc.
-If you go to the right again, all attribute values will be listed again, and you can select another attribute value to output.
-If you have selected at least one condition (attribute, operator, value) and one action, you can complete the creation of the new aura with ENTER.
+
+If you don't want to set any addition conditions, you need to set the action that will be executed if all conditions are true. To do this, select the attribute "Action" in the attribute list and go to the right again. Then there's a list with all actions that are available (audio output, chat output, etc). Select an action from the list and go to the right again. You will find all values that you can add to the output. Examples: "Spell name", "Target", etc. If you go to the right again, all attribute values will be listed again, and you can select another attribute value to output. If you have selected at least one condition (attribute, operator, value) and one action, you can complete the creation of the new aura with ENTER.
 
 # How to ride the elevator in Thunder Bluff
 Video tutorial: https://youtu.be/UEkgrypKvR4
