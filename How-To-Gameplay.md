@@ -8,6 +8,7 @@
 - [I've accidentally closed the Resurrect popup at my corpse. What now?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#ive-accidentally-closed-the-resurrect-popup-at-my-corpse-what-now)
 - [I've accidentally closed the release spirit popup after dying. What now?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#ive-accidentally-closed-the-release-spirit-popup-after-dying-what-now)
 - [How to do mining and herbalism?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#How-to-do-mining-and-herbalism)
+- [How to do fishing?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#How-to-do-fishing)
 
 # How / where do I repair my equipment?
 Most weapon/armor vendors do repair. Usually you don't need to do that manually. It's enough to get to such a merchant and interact with it. The addon automatically repairs your stuff if you're interacting with a merchant who provides the option to repair. If you have enough money.
@@ -50,3 +51,16 @@ There is an option to constantly scan for mining nodes/herbs while you are movin
 The default setting is Off. Enable it under core > options > resource scanning > notify on resources.
 There is a key bind for this feature: core > sku key binds > bind key > toggle notify on resources
 It is scanning for the same resources that are enabled for the usual scans (core > options > resource scanning > mining/herbs). 
+
+# How to do fishing?
+- Find a fishing trainer and learn fishing.
+- Buy a fishing pole. Usually there is a vendor nearby the trainer, selling them.
+- Find some water. If your feet are getting wet, it's water. Or ask someone, if you have no idea. Fishing has a skill level. You will start with level 1. Zones have requirements on your fishing level. You can't fish in a high level zone with skill level 1. You need to find a low level zone, start fishing there, improving your fishing skill, and then get to higher level zones. For humans Goldshire is a great zone to start.
+- Equip your new fishing pole. It goes to your weapon slot. Actually all fishing poles are two-handed pole weapons. :)
+- Move to the water. Standing exactly at the waterline is working best. Turn to the water. 
+- Enable Interact Soft Targeting if it isn't already enabled.
+- Use your Fishing skill (you've learned that from the trainer). Not the fishing pole. Don't move. Fishing is a channeled skill. It runs 30 seconds and will stop on any movement.
+- Wait and listen carefully.
+- If your hear a splash sound, that means there's a fish. Press Interact with mouse over (default: shift + G) to reel the fish.
+- Repeat from "Use your fishing skill". 
+- Don't forget to replace the fishing pole by your usual weapon after fishing. Or your will fight using a fishing pole from now on. :)

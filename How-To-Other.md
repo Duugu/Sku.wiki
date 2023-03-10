@@ -2,8 +2,9 @@
 # Table of Contents
 - [Installing NVDA Sapi?](https://github.com/Duugu/Sku/wiki/How-To-Other#installing-nvda-sapi)
 - [How to create an aura](https://github.com/Duugu/Sku/wiki/How-To-Other#how-to-create-an-aura)
-- [How to ride the elevator in Thunder Bluff](https://github.com/Duugu/Sku/wiki/How-To-Other#How-to-ride-the-elevator-in-Thunder-Bluff)
 - [How to set auto casting for pet spells to on/off](https://github.com/Duugu/Sku/wiki/How-To-Other#how-to-set-auto-casting-for-pet-spells-to-onoff)
+- [Last resort if your character is stuck](https://github.com/Duugu/Sku/wiki/How-To-Other#Last-resort-if-your-character-is-stuck)
+- [How to unlearn professions](https://github.com/Duugu/Sku/wiki/How-To-Other#How-to-unlearn-professions)
 
 
 # Installing NVDA Sapi
@@ -36,10 +37,31 @@ Select an action from the list and go to the right again. You will find all valu
 If you go to the right again, all attribute values will be listed again, and you can select another attribute value to output.
 If you have selected at least one condition (attribute, operator, value) and one action, you can complete the creation of the new aura with ENTER.
 
-# How to ride the elevator in Thunder Bluff
-Video tutorial: https://youtu.be/UEkgrypKvR4
-
 # How to set auto casting for pet spells to on/off
 /petautocastoff spellname<br>
 /petautocaston spellname<br>
 /petautocasttoggle spellname<br>
+
+# Last resort if your character is stuck
+If your character is totally stuck, or your can't get back to your corpse and to a spirit healer, or all of that, you can use the Blizzard stuck character service to have your character moved to some safe place. 
+- Logout with that character.
+- Go to https://eu.battle.net/support/en/help/wf/wow/586/834
+- Login with your battle.net account, if you are not logged in.
+- Select Continue at the bottom of that page.
+- Find the character in the list and click on Select Character.
+- Click on Move Character.
+There is some unkown limit on how fast you can use that service. You most probably can't use it every minute.<br>
+And the page is slow. Just wait if it is loading.
+
+# How to unlearn professions
+Warning! Using the scripts below will unlearn skills without any further check. Be really careful to not unlearn the wrong skill!
+
+First use the following script to list all available skills with their IDs:
+/script for x=1,GetNumSkillLines() do local n=GetSkillLineInfo(x) print(x,n) end
+
+The skills and IDs will be printed to chat. Find the profession that you would like to unlearn and its ID. Like "7 Leatherworking", where 7 is the id. Then use the following script with that ID, to unlearn that profession without any additional check:
+/script AbandonSkill(id)
+
+Replace id by the actual ID of the profession you would like to unlearn.
+If everything was working well, there should be a message like "You have unlearned xy" in chat.
+Please be aware, that all scripts are case sensitive. 
