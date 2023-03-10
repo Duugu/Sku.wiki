@@ -8,13 +8,19 @@ You need to set Chat > Options > Settings > Default > Chat types > Creature whis
 
 # Death Knight Quest "An End To All Things..."
 Preamble: Even with the instructions below this quest is difficult and can take a lot of time, and you will die a lot. The easiest way is to group up with a sighted player and let that player do the quest. It will count for you too.
+
 If there is no sighted player available, here is how to do the quest without sighted help:
+
 Before you start: If you haven't already done so, set the key binding for Vehicle controls > Aim Up and Aim Down as well as the binding for "Exit Vehicle" to some keys.
+
 ## Movement on the Dragon (vehicle):
 If you are moving forward and backward, you are moving horizontally and up or down at the same time. Whether and how much you are moving up or down when moving forward depends on your current aiming direction. You can set the aiming with Aim Up and Aim Down. The addon tells you the current aiming direction every time you change it. 
+
 If the aiming direction is 0.5, you are aiming exactly forward and therefore moving exactly horizontally. If the aiming direction is less than 0.5, you are aiming downwards and thus you will move diagonally downwards when moving forwards. The smaller the number, the more downwards you move. At 0, you are aiming vertically downward and thus moving vertically downward when moving forward. If the number is more than 0.5, you are aiming up. You will move up on moving forward. At 1 you are aiming vertically upwards and thus moving vertically upwards with forward.
+
 On the dragon you can move up vertically with Jump (spacebar) and down with X (Move Down). 
 Moving up and down is always the same regardless of your aiming direction. The aiming direction only affects the forward movement.
+
 ## Quest flow:
 You have to destroy ballista and soldiers on the ground. Those which will be firing at your dragon if you are flying too low. 
 Therefore, after getting onto the dragon, first of all fly vertically upwards (spacebar) for 6 seconds.
