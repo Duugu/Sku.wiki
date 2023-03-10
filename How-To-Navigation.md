@@ -2,7 +2,7 @@
 - [How do I navigate using waypoints, routes and close routes?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#how-do-i-navigate-using-waypoints-routes-and-close-routes)
 - [How do I navigate to my corpse on death?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#how-do-i-navigate-to-my-corpse-on-death)
 - [How to use the deeprun tram?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#How-to-use-the-deeprun-tram)
-- [How to ride the elevator in Thunder Bluff](https://github.com/Duugu/Sku/wiki/How-To-Other#How-to-ride-the-elevator-in-Thunder-Bluff)
+- [How to ride the elevator in Thunder Bluff](https://github.com/Duugu/Sku/wiki/How-To-Navigation#How-to-ride-the-elevator-in-Thunder-Bluff)
 
 
 
@@ -29,23 +29,35 @@ The third option is close routes. As stated, not all waypoints are connected to 
 
 ## Entry points: the most important thing for route navigation
 So, Shift F9 is providing a list of waypoints that you could navigate to. In a straight line from your current position to the destination waypoint. If you are not on a flat surface, without any obstacles between you and the destination waypoint, then that won’t work. Either because there are obstacles like fences, trees, buildings and walls, or because your target waypoint it on top of a high bridge and you below the bridge in the water.
+
 That means, you need to take a route. A route is leading you along predefined paths over linked waypoints to your destination. Those predefined paths over linked waypoints are what we call routes. Routes are always free of obstacles, as the person who has linked the waypoints did that with blind navigation in mind. Waypoints are only linked to other waypoints, if there are no obstacles between them.
+
 All the links between waypoints (we have more than 50,000 of those links) are building a network. Even if a waypoint you would like to navigate to isn’t linked to something nearby your current position you can reach that. You just take some other linked (!) waypoint nearby your position, get to that waypoint, and then you are navigating over many linked waypoints in between your starting waypoint and the destination waypoint.
+
 The only thing you need for that is a linked waypoint nearby your current position, your entry point to the network. The closer to your position, the better, as you need to get to that entry point without any help.
+
 If you press Shift F10, then you start a new route via the network of linked waypoints. Press Shift F10 and immediately hold on! Don’t instantly go to the next submenu. 
 Check what the menu first shows on Shift F10. It is a list with just one waypoint. That is your entry point to the routes network. Your entry point always is the closest waypoint to your current position that is linked to the routes network. From there you can reach every other waypoint in the network via one or many of those safe links.
 
 That means, on Shift F10, don’t go instantly right. First mind what the shown entry point is. And if that entry point even is appropriate!
+
 Let’s assume you are swimming in the water way below of the bridge to the city gates of Stormwind. You press shift f10, and the menu is showing a Stormwind City Guard as your closest entry point (the closed connected waypoint to your current position). Then that means, you could start a nice little route from that entry point, IF (and only IF!) you could get to that Guard. Because the guard is the entry point. The safe routes navigation starts from there. The way TO that Guard (the entry point) isn’t safe or free of obstacles. Your need to get to that Guard without any help!
+
 Now let’s consider if a Stormwind City Guard is supposed to swim in the water deep below the bridge to the Stormwind city gate. I am not an expert, but I guess he is not. That guard most probably is ON TOP of the bridge. You are not. Your are below the bridge in the water. 
+
 So, would that guard make a good entry point to the routes network, to navigate from there via safe routes? Of course not. How should you get to the guard? That is your entry point. You would have to move to it, to start the route navigation. It’s somewhere on top of the bridge. Above you. You would have to move to the end of the bridge, over the bridge, and to the guard. And all that without support. Because the safe routes are starting from the entry point. Not from your current position.
+
 What you need to do is, you first of all need to check the entry point on Shift F10. Is that entry point reachable? Is it on your current level if you are in a building? Is it on top of the mountain and you are in a cave deep in that mountain? Or is it in the cave? Is it at the water level, if you are swimming? Or could it be on top of the bridge that is crossing the waters?
+
 One way to do that is, to just tab target around to find NPCs or mobs. If you can target it with tab, then it most probably is on your level, in the cave, in the room you are currently in or near you in the water and not on top of the bridge above you. And then it could serve as an entry point for a route, as you would be able to get to that entry point to start the safe route navigation from there.
+
 If your current entry point on Shift F10 isn’t applicable (because it is the guard on the bridge above you) then find a more appropriate waypoint. Get to that waypoint (via Shift F9, the navigation to a waypoint). Then, at the position of that waypoint try Shift F10 again. Has the entry point changed to that waypoint? Nice, take a route from there. The shown entry point on Shift F10 still is inappropriate (for example another guard)? Try to find another mob or npc in your area. Get there, try Shift f10 again.
 Do that until you found an entry point that is on your current level. Then take a route from there.
 
 One more tipp on entry points: Many points are just named "Auto". Those points don't serve well as entry points, as you can't decide by their name if they are appropiate. Try to find a waypoint with a name, to get an idea if it is an appropiate entry point.
+
 And, that all is only required if you are in an area where entry points could be inappropiate. Like a building with several floors. Or a cave, where other waypoints could be above the cave on the surface. 
+
 If you are  in the middle of nowhere, with nothing above or below your, then in most cases any close linked waypoint can serve as an appropiate waypoint to start a route navigation. 
 
 ## Conclusion
