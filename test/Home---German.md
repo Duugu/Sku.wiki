@@ -8,3 +8,5 @@ There are some main pages. Those pages are always available from any page via th
 - [FAQ](https://github.com/Duugu/Sku/wiki/FAQ-Category)
 - [Tipps and Tricks](https://github.com/Duugu/Sku/wiki/Tipps-and-Tricks-Category)
 - [Important Links](https://github.com/Duugu/Sku/wiki/Important-Links-Category)
+
+test
