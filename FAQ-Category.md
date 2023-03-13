@@ -22,10 +22,10 @@ There is a bug within the Blizzard TTS implementation (that one is used to read 
 
 # Installation, setup, server selection, character creation
 ## What game version we're playing?
-We're playing WoW The Burning Crusade Classic. NOT Warcraft Classic or Retail (that is named just World of Warcraft). The addon is only for WoW The Burning Crusade Classic. You can't use it with any other game version.
+We're playing WoW Wrath of the Lich King. NOT Warcraft Classic or Retail (that is named just World of Warcraft). The addon is only for WoW Wrath of the Lich King. You can't use it with any other game version.
 
 ## Can I use a starter account to test the game for free?
-No, you can't. With the free starter account you can play/test the Retail game version only. You can't have access to what we're playing (WoW The Burning Crusade Classic). You need a payed subscription for that.
+No, you can't. With the free starter account you can play/test the Retail game version only. You can't have access to what we're playing (WoW Wrath of the Lich King). You need a payed subscription for that.
 
 ## What server / realm should I choose to play on?
 Servers/realms and guilds (if there are any suggested guilds for a server):
@@ -34,8 +34,8 @@ Servers/realms and guilds (if there are any suggested guilds for a server):
 - Alliance: Windseeker (US East); suggested guild: "Bulldozer"
 - Horde: Askandi (US East); no suggested guild
 ### EU region:
-- Alliance: Lakeshire (Deutsch/German); empfohlene Gilde: Gilde "Flügel an Flügel
-- Horde: Razorfen (Deutsch/German); keine empfohlene Gilde
+- Alliance: Lakeshire (German); suggested guild: "Flügel an Flügel
+- Horde: Razorfen (German); no suggested guild
 - Alliance: Pyrewood Village (English); no suggested guild
 - Horde: Mirage Raceway (English); no suggested guild 
 
