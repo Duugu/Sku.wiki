@@ -1,4 +1,3 @@
-# Introduction on creating and editing tutorials
 This guide is intended for tutorial authors only. It is not relevant for tutorial users. The use of tutorials is self explaining.
 
 ## How tutorials work
