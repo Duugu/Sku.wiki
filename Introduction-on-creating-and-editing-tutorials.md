@@ -57,7 +57,7 @@ Finally, when you create the triggers in a tutorial under "Adventure Guide > Tut
 ## Info on some trigger elements and values
 Most of the trigger elements are self explaining. However, you need to know a few details about some of them:
 - Info Step: This trigger has no condition. It is used for steps where you just want to communicate something to the player without waiting for any activity. The player can immediately switch to the next step.
-- Target unit name: Here you can check two values. "Open text input" gives you the option to enter a name or part of a name. For example, "mail vendor". With "Id of your current target", you are checking against the unique and language-independent NPC ID of your current target instead. The advantage of this is that no one has to translate the name or part of the name you have entered when translating the tutorial.
+- Target unit name: Here you can check two values. "Open text input" gives you the option to enter a name or part of a name. For example, "blacksmith". With "Id of your current target", you are checking against the unique and language-independent NPC ID of your current target instead. The advantage of this is that no one has to translate the name or part of the name you have entered when translating the tutorial.
 - TTS string: Checks all TTS outputs of the addon whether the text you entered is included. Upper and lower case are ignored.
 
 ## A few tips for creating good tutorials
