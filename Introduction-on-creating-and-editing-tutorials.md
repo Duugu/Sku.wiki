@@ -42,7 +42,8 @@ You now could create as many more steps as you want. You also could set a few ot
 However, it is saved in your local profile and therefore is only available to you. If you would like to make it available to others, you need to export the tutorial. Go to "Adventure Guide > Tutorials > Tutorial Editor > Existing" and to your tutorial. Then go right and down to "Export". Then press ENTER. Copy the data. Paste it outside of the game into a text file.
 
 You can share the text file with other players or the Sku team. Other players can import your tutorial via the text file. To do this, they simply go to "Adventure Guide > Tutorials > Tutorial Editor > Import". Or the Sku-Team can permanently embed your tutorial in the addon. Then it is always available for everyone without import.
-Advanced settings for tutorials, steps, and triggers
+
+## Advanced settings for tutorials, steps, and triggers
 
 When editing a tutorial under "Adventure Guide > Tutorials > Tutorial Editor > Name of your tutorial", there are various other options for the tutorial. Most of them are self-explanatory. Here are the others:
 - Start over: Simply start this tutorial from step one. To easily test your tutorial during development.
