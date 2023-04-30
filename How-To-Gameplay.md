@@ -8,7 +8,7 @@
 - [I've accidentally closed the release spirit popup after dying. What now?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#ive-accidentally-closed-the-release-spirit-popup-after-dying-what-now)
 - [How to do mining and herbalism?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#How-to-do-mining-and-herbalism)
 - [How to do fishing?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#How-to-do-fishing)
-- [What is Auto Attack?](https://github.com/Duugu/Sku/wiki/What-is-Auto-Attack)
+- [What is Auto Attack?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#What-is-Auto-Attack)
 
 # How / where do I repair my equipment?
 Most weapon/armor vendors do repair. Usually you don't need to do that manually. It's enough to get to such a merchant and interact with it. The addon automatically repairs your stuff if you're interacting with a merchant who provides the option to repair. If you have enough money.
