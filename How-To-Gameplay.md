@@ -8,7 +8,7 @@
 - [I've accidentally closed the release spirit popup after dying. What now?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#ive-accidentally-closed-the-release-spirit-popup-after-dying-what-now)
 - [How to do mining and herbalism?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#How-to-do-mining-and-herbalism)
 - [How to do fishing?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#How-to-do-fishing)
-- [What is Auto attack?](https://github.com/Duugu/Sku/wiki/What-is-Auto-attack)
+- [What is Auto Attack?](https://github.com/Duugu/Sku/wiki/What-is-Auto-Attack)
 
 # How / where do I repair my equipment?
 Most weapon/armor vendors do repair. Usually you don't need to do that manually. It's enough to get to such a merchant and interact with it. The addon automatically repairs your stuff if you're interacting with a merchant who provides the option to repair. If you have enough money.
@@ -77,12 +77,12 @@ It is scanning for the same resources that are enabled for the usual scans (core
 - Don't forget to replace the fishing pole by your usual weapon after fishing. Or your will fight using a fishing pole from now on. :)
 
 # What is Auto attack?
-Auto attack is an On/Off ability. If it is enabled (automatically or by you) then it keeps active until it is disabled (automatically or by you).
-You better think of "Auto attack" as "Melee auto attack", because auto attack enabled only means you are automatically melee attacking your current hard target using your equipped weapon until auto attack is disabled.
-Automatically enables and stays enabled on pressing G (interact) on a hostile target. Even if you are not yet in melee range. Will auto melee attack your current target as soon as you are getting in melee range. If you are switching targets it stays enabled and attacks your new target. Automatically disables if you have no target (either Escape to clear your target, or your current target dies).
-Will not auto enable if you are attacked by something.
-Will not auto enable if you're using any ranged spell like Frostbolt, Holy Pain, etc..
-Will auto enable if you are using melee attack skills like warriors Heroic Strike.
-Will auto enable if you are using ranged attack skills like hunters Auto Shot.
-Everything above is valid for your enemy soft target too (if you have enemy soft targeting enabled). Exception is, with your soft target, you can't stop auto attack by just clearing your hard target, as you don't have any hard target in that case. You will have to actively use the Auto Attack skill on your bar to disable it on a soft target, or to explicit hard target something and then clear your hard target using Escape. 
+Auto attack is an On/Off ability. If it is enabled (automatically or by you) then it keeps active until it is disabled (automatically or by you).<br>
+You better think of "Auto attack" as "Melee auto attack", because auto attack enabled only means you are automatically melee attacking your current hard target using your equipped weapon until auto attack is disabled.<br>
+Automatically enables and stays enabled on pressing G (interact) on a hostile target. Even if you are not yet in melee range. Will auto melee attack your current target as soon as you are getting in melee range. If you are switching targets it stays enabled and attacks your new target. Automatically disables if you have no target (either Escape to clear your target, or your current target dies).<br>
+Will not auto enable if you are attacked by something.<br>
+Will not auto enable if you're using any ranged spell like Frostbolt, Holy Pain, etc..<br>
+Will auto enable if you are using melee attack skills like warriors Heroic Strike.<br>
+Will auto enable if you are using ranged attack skills like hunters Auto Shot.<br>
+Everything above is valid for your enemy soft target too (if you have enemy soft targeting enabled). Exception is, with your soft target, you can't stop auto attack by just clearing your hard target, as you don't have any hard target in that case. You will have to actively use the Auto Attack skill on your bar to disable it on a soft target, or to explicit hard target something and then clear your hard target using Escape. <br>
 Hunters Auto Shot basically is using the same mechanic as Auto Attack, just for ranged attacks using your equipped ranged weapon.
