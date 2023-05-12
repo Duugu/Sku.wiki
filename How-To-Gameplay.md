@@ -1,6 +1,7 @@
 # Table of Contents
 - [How / where do I repair my equipment?](https://github.com/Duugu/Sku/wiki/How-To#how--where-do-i-repair-my-equipment)
 - [How do I find available quests?](https://github.com/Duugu/Sku/wiki/How-To#how-do-i-find-available-quests)
+- [How do i collect quest items on the ground or interact with items around me?](https://github.com/Duugu/Sku/wiki/How-To#How-do-i-collect-quest-items-on_the-ground_or_interact_with-items-around-me)
 - [Where do I get details on what abilities are on my action bars and how to I customise that?](https://github.com/Duugu/Sku/wiki/How-To#where-do-i-get-details-on-what-abilities-are-on-my-action-bars-and-how-to-i-customise-that)
 - [What is that attack ability on my action bar and how is it working?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#what-is-that-attack-ability-on-my-action-bar-and-how-is-it-working)
 - [How do I find a merchant to sell or buy stuff?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#how-do-i-find-a-merchant-to-sell-or-buy-stuff)
@@ -22,6 +23,14 @@ Important: There are some fake waypoints for merchants and trainers in the lists
 Open your questbook with L. The audio menu opens with your questlog selected. If you don't have any quests yet, go down to Quest database, right to Starts in zone, right again to by distance and right again. There you will find a comprehensive list of all quests you could accept on your current level, sorted by the distance to the quest giver.
 
 Select a quest, go right and choose Quest start to see the name of the quest giver. Go right again, and you will be able to start a route, close route or waypoint navigation to that questgiver. If you have no idea what a route is, read How do I navigate using waypoints, routes and close routes? first!
+
+# How do i collect quest items on the ground or interact with items around me?
+For this you can use the feature called "Soft targeting", which informs you about enemies, items or friendlies.
+
+* Enemies: This is on by default and will inform you of units you can attack. It has a large range, but a narrow arc in which it will inform you. A shortcut to toggle this is Shift+I
+* Items: This is off by default. When activated it will inform you of items on the ground e.g. quest items you can collect, mailboxes, chairs or different resources like mines, herbs and skinnable bodies. It has a short range bud a very wide arc. You can toggle this using Shift+O.
+* Friendlies: This is off by default and will inform you of friendly characters around you. You can toggle this with Shift+P.
+
 
 # Where do I get details on what abilities are on my action bars and how to I customise that?
 Go to Core > Action bars > Action bar 1: That's your first action bar (there are 6 of them). Go right to see the 12 slots of that bar and what's currently assigned to each slot. You can also push the shortcut Shift+F11 to get to the action bar menu straight away.
