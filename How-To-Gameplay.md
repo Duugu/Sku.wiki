@@ -24,7 +24,7 @@ Open your questbook with L. The audio menu opens with your questlog selected. If
 Select a quest, go right and choose Quest start to see the name of the quest giver. Go right again, and you will be able to start a route, close route or waypoint navigation to that questgiver. If you have no idea what a route is, read How do I navigate using waypoints, routes and close routes? first!
 
 # Where do I get details on what abilities are on my action bars and how to I customise that?
-Go to Core > Action bars > Main action bar. That's your first action bar (there are 6 of them). Go right to see the 12 slots of that bar and what's currently assigned to each slot.
+Go to Core > Action bars > Action bar 1: That's your first action bar (there are 6 of them). Go right to see the 12 slots of that bar and what's currently assigned to each slot. You can also push the shortcut Shift+F11 to get to the action bar menu straight away.
 
 If you just started the game, there's the attack ability assigned to button 1. And that button 1 is bound to the keyboard key 1. What is on button 2-5 depends on your class. Just go down to see all buttons and their assignments. If you would like to know what that action is, just read the tooltip for that button (press shift + down arrow on that menu entry, hold SHIFT and repleatly press DOWN to read the text).
 
