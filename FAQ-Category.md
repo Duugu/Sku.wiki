@@ -49,7 +49,7 @@ Yes, if you set your client language to English. The server language doesn't mat
 Go to Chat > Options > TTS speed and change that value. Higher values are faster.
 
 ## What is the Skufluegel addon?
-Skufluegel is an addon for sighted players that supports them in playing with visually impaird / blind players. That addon shows the sighted player what you're doing (looting, following, interacting, etc.) and provides them an option to remotly set you on follow. Just let them download the addon. There is a readme.txt file in that download, explaining the features.
+Skufluegel is an addon for sighted players that supports them in playing with visually impaird / blind players. That addon shows the sighted player what you're doing (looting, following, interacting, etc.). Just let them download the addon. There is a readme.txt file in that download, explaining the features.
 
 ## How do I end the login / gaming script?
 Press ALT + ESC. There's no audio feedback. The script task is just killed.
