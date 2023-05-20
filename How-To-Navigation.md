@@ -3,6 +3,7 @@
 - [How do I navigate to my corpse on death?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#how-do-i-navigate-to-my-corpse-on-death)
 - [How to use the deeprun tram?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#How-to-use-the-deeprun-tram)
 - [How to ride the elevator in Thunder Bluff](https://github.com/Duugu/Sku/wiki/How-To-Navigation#How-to-ride-the-elevator-in-Thunder-Bluff)
+- [What are the different beacon types and what does near and far mean?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#What-are-the-different-beacon-types-and-what-does-near-and-far-mean)
 
 
 
@@ -98,3 +99,9 @@ Don't move once the game has loaded the new zone.
 
 # How to ride the elevator in Thunder Bluff
 Video tutorial: https://youtu.be/UEkgrypKvR4
+
+# What are the different beacon types and what does "near" and "far" mean?
+First of all, there are two different beacon types with different sounds and fixed "reach" distances. "Small" beacons have that heartbeat sound. You need to get 1 meter close to the beacon to have it considered as "reached" and the next beacon starting. "Big" becaons have a gong sounds. With those beacons you need to get 10 meters close to the beacon to "reach" it. The big beacons are used very rarely. You easily could play hours without ever getting a "big" beacon. But you for sure will realize the different beacon sound it it happens. You can't change anything on behaviour. This is just fyi.
+
+And there is that feature that sometimes is saying "near" and "far" if you are following a route. That applies only on small beacons. The standard ones with the heartbeat sound. This feature is automatically evaluating the current route and decides if you need navigate carefully, or not. If it is realizing that you don't need to navigate very carefully, then it is auto-changing the "reached distance" for standard/heartbeat beacons from 1 meter to 4 meters. In that case it is saying "far". If the feature is realizing that you are in a difficult area, and need to hit the beacons very precisely to have the current route working, the it is auto-changing the beacons "reached distance" to 1 meter and is saying "near". So, "near" means, from now on you need to get 1 meter close to the beacons to have them considered as reached, and "far" means you only need to get to 4 meters.
+This feature can be manually toggled with control + Q. To "always far", "always near" and "auto".
