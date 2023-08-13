@@ -1,32 +1,33 @@
-# Sku features explained
+Sku features explained
 
 Below are details on some major features. Most of the texts are directly from the sku release notes. Please take them with a grain of salt, as there could have been changes since release.
 Some feature sections have an UPDATES sub section at the end. The Updates section has some important changes on the feature since it was released.
 
 # Table of Contents
-- [Chat](https://github.com/Duugu/Sku/wiki/sku-features-explained#Chat)
-- [Soft Targeting](https://github.com/Duugu/Sku/wiki/sku-features-explained#Soft-Targeting)
-- [Private Sku Target Markers](https://github.com/Duugu/Sku/wiki/sku-features-explained#Private-Sku-Target-Markers)
-- [Turn to Unit](https://github.com/Duugu/Sku/wiki/sku-features-explained#Turn-to-Unit)
-- [Dial Targeting](https://github.com/Duugu/Sku/wiki/sku-features-explained#Dial-Targeting)
-- [Waypoint Layers](https://github.com/Duugu/Sku/wiki/sku-features-explained#Waypoint-Layers)
-- [Fall detection](https://github.com/Duugu/Sku/wiki/sku-features-explained#Fall-detection)
-- [Quest notifications](https://github.com/Duugu/Sku/wiki/sku-features-explained#Quest-notifications)
-- [Auto turn towards the current beacon](https://github.com/Duugu/Sku/wiki/sku-features-explained#Auto-turn-towards-the-current-beacon)
-- [Scanning for herbs and mineral veins](https://github.com/Duugu/Sku/wiki/sku-features-explained#Scanning-for-herbs-and-mineral-veins)
-- [Tooltips](https://github.com/Duugu/Sku/wiki/sku-features-explained#Tooltips)
-- [Wiki](https://github.com/Duugu/Sku/wiki/sku-features-explained#Wiki)
-- [LFG tool](https://github.com/Duugu/Sku/wiki/sku-features-explained#LFG-tool)
-- [Notify on resources like mining nodes or herbs](https://github.com/Duugu/Sku/wiki/sku-features-explained#Notify-on-resources-like-mining-nodes-or-herbs)
-- [Set Quick Waypoint to coordinates](https://github.com/Duugu/Sku/wiki/sku-features-explained#Set-Quick-Waypoint-to-coordinates)
-- [Health monitor](https://github.com/Duugu/Sku/wiki/sku-features-explained#Health-monitor)
-- [Power monitor](https://github.com/Duugu/Sku/wiki/sku-features-explained#Power-monitor)
-- [Combat Monitor](https://github.com/Duugu/Sku/wiki/sku-features-explained#Combat-Monitor)
-- [Debuff monitor](https://github.com/Duugu/Sku/wiki/sku-features-explained#Debuff-monitor)
-- [Party monitor](https://github.com/Duugu/Sku/wiki/sku-features-explained#Party-monitor)
-- [Auction house](https://github.com/Duugu/Sku/wiki/sku-features-explained#Auction-house)
-- [Special tasks](https://github.com/Duugu/Sku/wiki/sku-features-explained#Special-tasks)
-- [Calendar](https://github.com/Duugu/Sku/wiki/sku-features-explained#Calendar)
+- [Chat](https://github.com/Duugu/Sku/wiki/sku-features-explained#chat)
+- [Soft Targeting](https://github.com/Duugu/Sku/wiki/sku-features-explained#soft-targeting)
+- [Private Sku Target Markers](https://github.com/Duugu/Sku/wiki/sku-features-explained#private-sku-target-markers)
+- [Turn to Unit](https://github.com/Duugu/Sku/wiki/sku-features-explained#turn-to-unit)
+- [Dial Targeting](https://github.com/Duugu/Sku/wiki/sku-features-explained#dial-targeting)
+- [Waypoint Layers](https://github.com/Duugu/Sku/wiki/sku-features-explained#waypoint-layers)
+- [Fall detection](https://github.com/Duugu/Sku/wiki/sku-features-explained#fall-detection)
+- [Quest notifications](https://github.com/Duugu/Sku/wiki/sku-features-explained#quest-notifications)
+- [Auto turn towards the current beacon](https://github.com/Duugu/Sku/wiki/sku-features-explained#auto-turn-towards-the-current-beacon)
+- [Scanning for herbs and mineral veins](https://github.com/Duugu/Sku/wiki/sku-features-explained#scanning-for-herbs-and-mineral-veins)
+- [Tooltips](https://github.com/Duugu/Sku/wiki/sku-features-explained#tooltips)
+- [Wiki](https://github.com/Duugu/Sku/wiki/sku-features-explained#wiki)
+- [LFG tool](https://github.com/Duugu/Sku/wiki/sku-features-explained#lfg-tool)
+- [Notify on resources like mining nodes or herbs](https://github.com/Duugu/Sku/wiki/sku-features-explained#notify-on-resources-like-mining-nodes-or-herbs)
+- [Set Quick Waypoint to coordinates](https://github.com/Duugu/Sku/wiki/sku-features-explained#set-quick-waypoint-to-coordinates)
+- [Health monitor](https://github.com/Duugu/Sku/wiki/sku-features-explained#health-monitor)
+- [Power monitor](https://github.com/Duugu/Sku/wiki/sku-features-explained#power-monitor)
+- [Combat Monitor](https://github.com/Duugu/Sku/wiki/sku-features-explained#combat-monitor)
+- [Debuff monitor](https://github.com/Duugu/Sku/wiki/sku-features-explained#debuff-monitor)
+- [Party monitor](https://github.com/Duugu/Sku/wiki/sku-features-explained#party-monitor)
+- [Auction house](https://github.com/Duugu/Sku/wiki/sku-features-explained#auction-house)
+- [Special tasks](https://github.com/Duugu/Sku/wiki/sku-features-explained#special-tasks)
+- [Calendar](https://github.com/Duugu/Sku/wiki/sku-features-explained#calendar)
+
 
 # Chat
 The chat and all features described below are now usable in combat.
